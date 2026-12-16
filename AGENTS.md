@@ -22,14 +22,14 @@ CI（`.github/workflows/ci.yml`）用 `voidzero-dev/setup-vp` 在 Node 22/24/26 
 
 ## 架构
 
-| 文件 | 作用 |
-|---|---|
-| `snippets/vue-html.json` | 数据库查询组件 `<unicloud-db>`，服务于 `vue-html` / `vue` / `html` |
-| `snippets/javascript.json` | uniCloud 客户端与云函数/云对象 API，服务于 `javascript` / `javascriptreact` / `typescript` / `typescriptreact` / `vue` |
-| `package.json` → `contributes.snippets` | 把每个片段文件映射到对应语言 ID |
-| `tests/snippets.test.mjs` | 检查片段结构、`contributes` 覆盖、`$0` 收尾和 JavaScript 可解析性 |
-| `tests/readme.test.mjs` | 断言 README 表格与片段完全对应 |
-| `tests/helpers.mjs` | 为两个测试文件加载片段、解析 README 表格 |
+| 文件                                    | 作用                                                                                                                            |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| `snippets/vue-html.json`                | 数据库查询组件 `<unicloud-db>`，服务于 `vue-html` / `vue` / `uvue` / `html`                                                     |
+| `snippets/javascript.json`              | uniCloud 客户端与云函数/云对象 API，服务于 `javascript` / `javascriptreact` / `typescript` / `typescriptreact` / `vue` / `uvue` |
+| `package.json` → `contributes.snippets` | 把每个片段文件映射到对应语言 ID，包含 uni-app x 的 `uvue` 语言                                                                  |
+| `tests/snippets.test.mjs`               | 检查片段结构、`contributes` 覆盖、`$0` 收尾和 JavaScript 可解析性                                                               |
+| `tests/readme.test.mjs`                 | 断言 README 表格与片段完全对应                                                                                                  |
+| `tests/helpers.mjs`                     | 为两个测试文件加载片段、解析 README 表格                                                                                        |
 
 ### 片段格式约定
 
